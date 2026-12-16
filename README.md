@@ -90,6 +90,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Cloudbet](https://github.com/cloudbet/sports-mcp-server)** – Structured sports and esports data via Cloudbet API: fixtures, live odds, stake limits, and markets.
 - **[CoinGecko](https://docs.coingecko.com/reference/mcp-server/)** - Official [CoinGecko API](https://www.coingecko.com/en/api) MCP Server for Crypto Price & Market Data, across 200+ blokchain networks and 8M+ tokens.
 - **[Comet Opik](https://github.com/comet-ml/opik-mcp)** - Query and analyze your [Opik](https://github.com/comet-ml/opik) logs, traces, prompts and all other telemtry data from your LLMs in natural language.
+- **[Computer Use Mini](https://github.com/joenayer/computer-use-mini)** - Single ~8 MB zero-`unsafe` Rust MCP server (`mini-mcpd`) + Chrome MV3 extension for controlling your real signed-in Chrome, background desktop GUI, persistent PTY shells, and filesystem over Streamable HTTP MCP (`2025-06-18`) with per-agent capability URLs, live human takeover for 2FA/CAPTCHAs, and `audit.jsonl` logging.
 - **[Context 7](https://github.com/upstash/context7-mcp)** - Context7 MCP - Up-to-date Docs For Any Cursor Prompt
 - **[Convex](https://stack.convex.dev/convex-mcp-server)** - Introspect and query your apps deployed to Convex.
 - **[Coresignal](https://github.com/Coresignal-com/coresignal-mcp/)** - Access comprehensive B2B data on companies, employees, and job postings for your LLMs and AI workflows.
